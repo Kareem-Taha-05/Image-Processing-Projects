@@ -162,15 +162,7 @@ python main.py
 <table>
 <tr>
 <td width="120" align="center">
-
-```
-  ╔══╗
-  ║∿∿║
-  ║∿∿║
-  ╚══╝
-   FS
-```
-
+<img src="https://kareem-taha-05.github.io/Fourier-Studio/docs/assets/ft_logo.png" width="90" alt="Fourier Studio Logo"/>
 </td>
 <td>
 
